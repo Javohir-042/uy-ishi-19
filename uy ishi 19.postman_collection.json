@@ -1,0 +1,400 @@
+{
+	"info": {
+		"_postman_id": "4e9ef251-7861-4a14-b1d7-0ce701e5c0ee",
+		"name": "uy ishi 19",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46116029",
+		"_collection_link": "https://javohir-4734146.postman.co/workspace/Javohir's-Workspace~2422f181-7f95-4401-8e69-9a121b3983f3/collection/46116029-4e9ef251-7861-4a14-b1d7-0ce701e5c0ee?action=share&source=collection_link&creator=46116029"
+	},
+	"item": [
+		{
+			"name": "author",
+			"item": [
+				{
+					"name": "GET",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Jaloliddin Manguberdi \",\n    \"age\": 33\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/authors/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"authors",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET ID",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Jaloliddin Manguberdi \",\n    \"age\": 33\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/authors/1",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"authors",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "post",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Jaloliddin Manguberdi \",\n    \"age\": 33\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/authors/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"authors",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "patch",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Amir Temur\",\n    \"age\": 68\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/authors/1",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"authors",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Amir Temur\",\n    \"age\": 68\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/authors/2",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"authors",
+								"2"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "books",
+			"item": [
+				{
+					"name": "port",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"Jaloliddin Manguberdining hayoti\",\n    \"price\": 200000\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/books/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"books",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:3000/index/books/",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"books",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "localhost:3000/index/books/2",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"books",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"Munavvarqori Abdurashidhonovning hayoti\",\n    \"price\": 100000\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/books/2",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"books",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"Munavvarqori Abdurashidhonovning hayoti\",\n    \"price\": 100000\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/books/2",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"books",
+								"2"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "orders",
+			"item": [
+				{
+					"name": "New Request",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"adress\": \"Toshkent\",\n    \"startdate\": \"01:01:2025\",\n    \"finishdate\": \"01:02:2025\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/orders",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"orders"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"adress\": \"Toshkent\",\n    \"startdate\": \"01:01:2025\",\n    \"finishdate\": \"01:02:2025\"\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/orders/2",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"orders",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"adress\": \"Toshkent1\",\n    \"startdate\": \"01-01-2026\",\n    \"finishdate\": \"01-02-2026\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/index/orders/2",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"orders",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"adress\": \"Toshkent1\",\n    \"startdate\": \"01-01-2026\",\n    \"finishdate\": \"01-02-2026\"\n}"
+						},
+						"url": {
+							"raw": "localhost:3000/index/orders/1",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"index",
+								"orders",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
